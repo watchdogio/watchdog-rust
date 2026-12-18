@@ -1,10 +1,12 @@
 # Watchdog for Rust
 
+[![GitHub v0.1.0](https://img.shields.io/badge/GitHub-v0.1.0-24292f)](https://github.com/watchdogio/watchdog-rust/releases/tag/v0.1.0)
+
 An asynchronous client for Tokio applications and a blocking client for synchronous tools.
 
 ## Install
 
-Version 0.1.0 is in preparation. The registry commands below apply after publication. For local testing, see [Development](#development).
+[Download the v0.1.0 source](https://github.com/watchdogio/watchdog-rust/archive/refs/tags/v0.1.0.zip) or see [Development](#development) for local setup. For current registry availability, check the [release notes](https://github.com/watchdogio/watchdog-rust/releases/tag/v0.1.0).
 
 Add the crate to your application. The Rust import uses an underscore.
 
