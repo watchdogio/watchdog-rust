@@ -1,12 +1,12 @@
 # Watchdog for Rust
 
-[![GitHub v0.1.0](https://img.shields.io/badge/GitHub-v0.1.0-24292f)](https://github.com/watchdogio/watchdog-rust/releases/tag/v0.1.0)
+[![GitHub v0.1.1](https://img.shields.io/badge/GitHub-v0.1.1-24292f)](https://github.com/watchdogio/watchdog-rust/releases/tag/v0.1.1)
 
 An asynchronous client for Tokio applications and a blocking client for synchronous tools.
 
 ## Install
 
-[Download the v0.1.0 source](https://github.com/watchdogio/watchdog-rust/archive/refs/tags/v0.1.0.zip) or see [Development](#development) for local setup. For current registry availability, check the [release notes](https://github.com/watchdogio/watchdog-rust/releases/tag/v0.1.0).
+[Download the v0.1.1 source](https://github.com/watchdogio/watchdog-rust/archive/refs/tags/v0.1.1.zip) or see [Development](#development) for local setup. For current registry availability, check the [release notes](https://github.com/watchdogio/watchdog-rust/releases/tag/v0.1.1).
 
 Add the crate to your application. The Rust import uses an underscore.
 
@@ -66,3 +66,7 @@ Requests describe the device making the call. Native apps usually omit `Origin`.
 ## Development
 
 Run `cargo test`, `cargo clippy --all-targets -- -D warnings` and `cargo package`.
+
+## License
+
+[MIT](https://github.com/watchdogio/watchdog-rust/blob/v0.1.1/LICENSE) · Copyright 2026 Watchdog.io
